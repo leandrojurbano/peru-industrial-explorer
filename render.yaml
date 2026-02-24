@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: peru-industrial-explorer
+    runtime: python
+    buildCommand: |
+      cd app && npm install && npm run build && cd ../backend && pip install -r requirements.txt
+    startCommand: cd backend && gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: FLASK_DEBUG
+        value: "0"
+      - key: GNEWS_API_KEY
+        value: ""
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: NODE_VERSION
+        value: "20.11.0"

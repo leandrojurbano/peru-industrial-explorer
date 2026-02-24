@@ -1,0 +1,27 @@
+# Claude
+.claude/
+
+# Data files
+*.xls
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Node
+app/node_modules/
+app/dist/
+app/.local
+
+# OS
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/

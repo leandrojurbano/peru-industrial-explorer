@@ -1,0 +1,1442 @@
+{
+  "mining": {
+    "sectorTotals": {
+      "fob2023": 40271297050,
+      "fob2024": 46850297040,
+      "fob2025": 59087603201
+    },
+    "companyCount": 1828,
+    "topCompanies": [
+      {
+        "name": "COMPAÑIA MINERA ANTAMINA S.A.",
+        "ruc": "20330262428",
+        "website": "http://www.antamina.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 4079696096,
+        "fob2024": 4619916777,
+        "fob2025": 5069901739,
+        "cagr": 0.115
+      },
+      {
+        "name": "SOUTHERN PERU COPPER CORPORATION, SUCURSAL DEL PERÚ",
+        "ruc": "20100147514",
+        "website": "www.southernperu.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 3200604365,
+        "fob2024": 3853018866,
+        "fob2025": 4331746078,
+        "cagr": 0.163
+      },
+      {
+        "name": "SOCIEDAD MINERA CERRO VERDE S.A.A.",
+        "ruc": "20170072465",
+        "website": "https://www.cerroverde.pe",
+        "region": "AREQUIPA",
+        "fob2023": 3992878773,
+        "fob2024": 3882135672,
+        "fob2025": 4258018943,
+        "cagr": 0.033
+      },
+      {
+        "name": "MINERA LAS BAMBAS S.A.",
+        "ruc": "20538428524",
+        "website": "www.lasbambas.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 3479632523,
+        "fob2024": 2949872440,
+        "fob2025": 4164690826,
+        "cagr": 0.094
+      },
+      {
+        "name": "TRAFIGURA PERU SOCIEDAD ANONIMA CERRADA - TRAFIGURA PERU S.A.C.",
+        "ruc": "20555286831",
+        "website": "www.trafigura.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 2128189386,
+        "fob2024": 2849756548,
+        "fob2025": 3870168497,
+        "cagr": 0.349
+      },
+      {
+        "name": "ANGLO AMERICAN QUELLAVECO S.A.",
+        "ruc": "20137913250",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 2500412004,
+        "fob2024": 2459464678,
+        "fob2025": 3010457502,
+        "cagr": 0.09699999999999999
+      },
+      {
+        "name": "GLENCORE PERU S.A.C.",
+        "ruc": "20524489300",
+        "website": "www.glencore.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 1296625188,
+        "fob2024": 1677012065,
+        "fob2025": 2184846017,
+        "cagr": 0.298
+      },
+      {
+        "name": "MINERA YANACOCHA S.R.L.",
+        "ruc": "20137291313",
+        "website": "www.yanacocha.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 540131616,
+        "fob2024": 849040022,
+        "fob2025": 1816865551,
+        "cagr": 0.8340000000000001
+      },
+      {
+        "name": "MINERA CHINALCO PERÚ S.A.",
+        "ruc": "20506675457",
+        "website": "www.chinalco.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 931127944,
+        "fob2024": 747408400,
+        "fob2025": 1676039406,
+        "cagr": 0.342
+      },
+      {
+        "name": "COMPAÑIA MINERA ANTAPACCAY S.A.",
+        "ruc": "20114915026",
+        "website": "www.xstratacopper.com.pe",
+        "region": "CUSCO",
+        "fob2023": 1472514210,
+        "fob2024": 1348420517,
+        "fob2025": 1423227475,
+        "cagr": -0.017
+      },
+      {
+        "name": "HUDBAY PERU S.A.C.",
+        "ruc": "20511165181",
+        "website": "www.hudbayminerals.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 1018566739,
+        "fob2024": 1066721213,
+        "fob2025": 1336699924,
+        "cagr": 0.146
+      },
+      {
+        "name": "SHOUGANG HIERRO PERU S.A.A.",
+        "ruc": "20100142989",
+        "website": "www.shougang.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 1616769731,
+        "fob2024": 1561482914,
+        "fob2025": 1270085312,
+        "cagr": -0.114
+      },
+      {
+        "name": "MINSUR S. A.",
+        "ruc": "20100136741",
+        "website": "http://www.minsur.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 786406741,
+        "fob2024": 1046627942,
+        "fob2025": 1221944714,
+        "cagr": 0.247
+      },
+      {
+        "name": "PROCESADORA SUDAMERICANA S R L",
+        "ruc": "20100277485",
+        "website": "http://www.psa.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 587546712,
+        "fob2024": 769615917,
+        "fob2025": 1035702149,
+        "cagr": 0.32799999999999996
+      },
+      {
+        "name": "NEXA RESOURCES CAJAMARQUILLA S.A.",
+        "ruc": "20261677955",
+        "website": "https://www.nexaresources.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 877455686,
+        "fob2024": 862791555,
+        "fob2025": 1005108116,
+        "cagr": 0.07
+      }
+    ]
+  },
+  "energy": {
+    "sectorTotals": {
+      "fob2023": 4152610282,
+      "fob2024": 4045744426,
+      "fob2025": 3656357488
+    },
+    "companyCount": 45,
+    "topCompanies": [
+      {
+        "name": "PERU LNG S.R.L.",
+        "ruc": "20506342563",
+        "website": "https://perulng.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 1540317282,
+        "fob2024": 1324768125,
+        "fob2025": 1412982531,
+        "cagr": -0.042
+      },
+      {
+        "name": "PLUSPETROL PERU CORPORATION S.A.",
+        "ruc": "20304177552",
+        "website": "http://www.pluspetrol.net",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 749956703,
+        "fob2024": 887234242,
+        "fob2025": 744398903,
+        "cagr": -0.004
+      },
+      {
+        "name": "REFINERIA LA PAMPILLA S.A.A",
+        "ruc": "20259829594",
+        "website": "http://www.repsol.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 458953295,
+        "fob2024": 412245182,
+        "fob2025": 453937762,
+        "cagr": -0.005
+      },
+      {
+        "name": "PETROLEOS DEL PERU PETROPERU SA",
+        "ruc": "20100128218",
+        "website": "http://www.petroperu.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 478444122,
+        "fob2024": 411518843,
+        "fob2025": 346097322,
+        "cagr": -0.149
+      },
+      {
+        "name": "PETROTAL PERU S.R.L.",
+        "ruc": "20513842377",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 221847224,
+        "fob2024": 274789688,
+        "fob2025": 220783259,
+        "cagr": -0.002
+      },
+      {
+        "name": "AIR BP PBF DEL PERU S.A.C.",
+        "ruc": "20601509416",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 175479409,
+        "fob2024": 181171024,
+        "fob2025": 150690245,
+        "cagr": -0.073
+      },
+      {
+        "name": "REPSOL TRADING PERU S.A.C.",
+        "ruc": "20555702991",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 95407060,
+        "fob2024": 125869378,
+        "fob2025": 121515748,
+        "cagr": 0.129
+      },
+      {
+        "name": "REPSOL MARKETING S.A.C.",
+        "ruc": "20513320753",
+        "website": "www.repsol.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 305979389,
+        "fob2024": 311618034,
+        "fob2025": 107934886,
+        "cagr": -0.406
+      },
+      {
+        "name": "TERPEL COMERCIAL DEL PERU S.R.L.",
+        "ruc": "20259880603",
+        "website": "http://www.exxonmobil.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 101486970,
+        "fob2024": 85920601,
+        "fob2025": 54753232,
+        "cagr": -0.265
+      },
+      {
+        "name": "VISTONY COMPAÑIA INDUSTRIAL DEL PERU SOCIEDAD ANONIMA CERRADA",
+        "ruc": "20102306598",
+        "website": "https://vistony.pe/es",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 17467243,
+        "fob2024": 22212348,
+        "fob2025": 22095878,
+        "cagr": 0.125
+      },
+      {
+        "name": "FUEL LOGISTICS SOCIEDAD ANONIMA CERRADA",
+        "ruc": "20547737904",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 189825,
+        "fob2024": 741740,
+        "fob2025": 10320154,
+        "cagr": 6.372999999999999
+      },
+      {
+        "name": "ICARO DIECISIETE S.A.S. SUCURSAL DEL PERU",
+        "ruc": "20602542115",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 303524,
+        "fob2024": 1569789,
+        "fob2025": 2949791,
+        "cagr": 2.117
+      },
+      {
+        "name": "OIL TRADING SAC",
+        "ruc": "20507656367",
+        "website": "www.oiltrading.com",
+        "region": "CALLAO",
+        "fob2023": 1304384,
+        "fob2024": 755958,
+        "fob2025": 2027430,
+        "cagr": 0.247
+      },
+      {
+        "name": "LIMAGAS NATURAL PERU SOCIEDAD ANONIMA",
+        "ruc": "20516556561",
+        "website": "https://limagas.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 13275,
+        "fob2024": 46465,
+        "fob2025": 1685365,
+        "cagr": 10.267999999999999
+      },
+      {
+        "name": "BLENDING S.A.C.",
+        "ruc": "20519320305",
+        "website": "www.blendingsac.com",
+        "region": "CALLAO",
+        "fob2023": 0,
+        "fob2024": 1030666,
+        "fob2025": 1460078,
+        "cagr": 0
+      }
+    ]
+  },
+  "metalmech": {
+    "sectorTotals": {
+      "fob2023": 3207745311,
+      "fob2024": 3659901090,
+      "fob2025": 4234149717
+    },
+    "companyCount": 4741,
+    "topCompanies": [
+      {
+        "name": "TECNOFIL S A",
+        "ruc": "20100103223",
+        "website": "http://www.tecnofil.com.pe/content/index.php",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 355381045,
+        "fob2024": 592275891,
+        "fob2025": 772313250,
+        "cagr": 0.474
+      },
+      {
+        "name": "INDECO S.A.",
+        "ruc": "20251293181",
+        "website": "www.nexans.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 217969336,
+        "fob2024": 256502192,
+        "fob2025": 320519881,
+        "cagr": 0.213
+      },
+      {
+        "name": "EMPRESA ADMINISTRADORA CERRO S.A.C.",
+        "ruc": "20538848060",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 50136990,
+        "fob2024": 133355107,
+        "fob2025": 176534710,
+        "cagr": 0.8759999999999999
+      },
+      {
+        "name": "PRODUCTOS NATURALES DE EXPORTACION S.A. - PRONEX S.A.",
+        "ruc": "20100725810",
+        "website": "http://web1.pronexperu.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 67589705,
+        "fob2024": 76623655,
+        "fob2025": 147468891,
+        "cagr": 0.47700000000000004
+      },
+      {
+        "name": "CORPORACION ACEROS AREQUIPA S.A.",
+        "ruc": "20370146994",
+        "website": "http://www.acerosarequipa.com/",
+        "region": "ICA",
+        "fob2023": 195274552,
+        "fob2024": 128626162,
+        "fob2025": 130633792,
+        "cagr": -0.182
+      },
+      {
+        "name": "ZINC INDUSTRIAS NACIONALES S A",
+        "ruc": "20100015014",
+        "website": "https://www.zinsa.com/es/",
+        "region": "CALLAO",
+        "fob2023": 118377592,
+        "fob2024": 123139875,
+        "fob2025": 117798664,
+        "cagr": -0.002
+      },
+      {
+        "name": "FAMESA EXPLOSIVOS S.A.C.",
+        "ruc": "20100112214",
+        "website": "www.famesa.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 65742025,
+        "fob2024": 54655955,
+        "fob2025": 90364637,
+        "cagr": 0.172
+      },
+      {
+        "name": "RESEMIN S.A.",
+        "ruc": "20100307902",
+        "website": "https://www.resemin.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 70076107,
+        "fob2024": 88424622,
+        "fob2025": 82776029,
+        "cagr": 0.087
+      },
+      {
+        "name": "MOTORES DIESEL ANDINOS S.A.- MODASA",
+        "ruc": "20417926632",
+        "website": "http://modasa.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 38291150,
+        "fob2024": 69521825,
+        "fob2025": 79645731,
+        "cagr": 0.442
+      },
+      {
+        "name": "OTERRA S.A.",
+        "ruc": "20505960361",
+        "website": "www.chrhansen.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 35187010,
+        "fob2024": 62439259,
+        "fob2025": 73344379,
+        "cagr": 0.444
+      },
+      {
+        "name": "COMPAÑIA GOODYEAR DEL PERU S.A.",
+        "ruc": "20100012856",
+        "website": "http://www.goodyear.com.pe",
+        "region": "CALLAO",
+        "fob2023": 49648157,
+        "fob2024": 62633715,
+        "fob2025": 66236081,
+        "cagr": 0.155
+      },
+      {
+        "name": "METALPREN S. A.",
+        "ruc": "20100166811",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 33895264,
+        "fob2024": 46093684,
+        "fob2025": 56526391,
+        "cagr": 0.29100000000000004
+      },
+      {
+        "name": "SENSIENT NATURAL COLORS PERU S.A.C.",
+        "ruc": "20602672841",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 20573677,
+        "fob2024": 31371732,
+        "fob2025": 50524054,
+        "cagr": 0.5670000000000001
+      },
+      {
+        "name": "EXSA S A",
+        "ruc": "20100094135",
+        "website": "www.exsa.net",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 21595223,
+        "fob2024": 29378260,
+        "fob2025": 49687310,
+        "cagr": 0.517
+      },
+      {
+        "name": "AGROAURORA  SOCIEDAD ANONIMA CERRADA - AGROAURORA S.A.C.",
+        "ruc": "20600180631",
+        "website": "",
+        "region": "LA LIBERTAD",
+        "fob2023": 42210796,
+        "fob2024": 45317082,
+        "fob2025": 47419149,
+        "cagr": 0.06
+      }
+    ]
+  },
+  "fisheries": {
+    "sectorTotals": {
+      "fob2023": 2933867515,
+      "fob2024": 3609077804,
+      "fob2025": 4675124995
+    },
+    "companyCount": 482,
+    "topCompanies": [
+      {
+        "name": "TECNOLOGICA DE ALIMENTOS S.A.",
+        "ruc": "20100971772",
+        "website": "www.tasa.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 285595845,
+        "fob2024": 591093712,
+        "fob2025": 614848906,
+        "cagr": 0.467
+      },
+      {
+        "name": "CORPORACION PESQUERA INCA S.A.C.",
+        "ruc": "20512868046",
+        "website": "https://www.cfgperu.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 45736873,
+        "fob2024": 367833657,
+        "fob2025": 455873708,
+        "cagr": 2.157
+      },
+      {
+        "name": "PESQUERA EXALMAR S.A.A.",
+        "ruc": "20380336384",
+        "website": "www.exalmar.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 215660517,
+        "fob2024": 417472191,
+        "fob2025": 448836161,
+        "cagr": 0.44299999999999995
+      },
+      {
+        "name": "PESQUERA DIAMANTE S.A.",
+        "ruc": "20159473148",
+        "website": "www.diamante.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 119522975,
+        "fob2024": 256643849,
+        "fob2025": 280360819,
+        "cagr": 0.532
+      },
+      {
+        "name": "AUSTRAL GROUP S.A.A",
+        "ruc": "20338054115",
+        "website": "http://www.austral.com.pe/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 73597809,
+        "fob2024": 181938501,
+        "fob2025": 238445377,
+        "cagr": 0.8
+      },
+      {
+        "name": "PESQUERA HAYDUK S.A.",
+        "ruc": "20136165667",
+        "website": "www.hayduk.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 115661071,
+        "fob2024": 236430081,
+        "fob2025": 198715529,
+        "cagr": 0.311
+      },
+      {
+        "name": "SEAFROST S.A.C.",
+        "ruc": "20356922311",
+        "website": "https://www.seafrost.com.pe/",
+        "region": "PIURA",
+        "fob2023": 145170685,
+        "fob2024": 159992088,
+        "fob2025": 197164415,
+        "cagr": 0.165
+      },
+      {
+        "name": "PRODUCTORA ANDINA DE CONGELADOS S.R.L.",
+        "ruc": "20484251861",
+        "website": "www.comexandina.com",
+        "region": "PIURA",
+        "fob2023": 80987497,
+        "fob2024": 35799847,
+        "fob2025": 111235851,
+        "cagr": 0.172
+      },
+      {
+        "name": "PESQUERA CENTINELA SOCIEDAD ANONIMA CERRADA",
+        "ruc": "20278966004",
+        "website": "www.centinela.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 30517570,
+        "fob2024": 76153362,
+        "fob2025": 100908248,
+        "cagr": 0.818
+      },
+      {
+        "name": "MARINASOL S.A.",
+        "ruc": "20513632569",
+        "website": "https://www.marinasol.com.pe/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 95220732,
+        "fob2024": 61218656,
+        "fob2025": 86503847,
+        "cagr": -0.047
+      },
+      {
+        "name": "PERUVIAN SEA FOOD S.A.",
+        "ruc": "20206228815",
+        "website": "www.interatlantic.es",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 58851199,
+        "fob2024": 32220855,
+        "fob2025": 85913045,
+        "cagr": 0.20800000000000002
+      },
+      {
+        "name": "COSTA MIRA SOCIEDAD ANONIMA CERRADA",
+        "ruc": "20526317930",
+        "website": "",
+        "region": "PIURA",
+        "fob2023": 57045018,
+        "fob2024": 25728557,
+        "fob2025": 81528067,
+        "cagr": 0.195
+      },
+      {
+        "name": "DSM MARINE LIPIDS PERU S.A.C.",
+        "ruc": "20546128424",
+        "website": "www.dsm.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 83562569,
+        "fob2024": 125000923,
+        "fob2025": 69713806,
+        "cagr": -0.087
+      },
+      {
+        "name": "PROVEEDORA DE PRODUCTOS MARINOS SOCIEDAD ANONIMA CERRADA",
+        "ruc": "20483957590",
+        "website": "https://www.produmar.com/en/nosotros.php",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 46261640,
+        "fob2024": 43105735,
+        "fob2025": 68194448,
+        "cagr": 0.214
+      },
+      {
+        "name": "PESQUERA HERMANOS CORDOVA S.A.C.",
+        "ruc": "20525495079",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 218243,
+        "fob2024": 1865064,
+        "fob2025": 61525631,
+        "cagr": 15.79
+      }
+    ]
+  },
+  "agroindustry": {
+    "sectorTotals": {
+      "fob2023": 10109884203,
+      "fob2024": 12305300498,
+      "fob2025": 14521991611
+    },
+    "companyCount": 3834,
+    "topCompanies": [
+      {
+        "name": "CAMPOSOL S.A.",
+        "ruc": "20340584237",
+        "website": "https://www.camposol.com.pe/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 338358774,
+        "fob2024": 483385328,
+        "fob2025": 488610287,
+        "cagr": 0.20199999999999999
+      },
+      {
+        "name": "MACHU PICCHU FOODS S.A.C.",
+        "ruc": "20500985322",
+        "website": "http://www.mpf.com.pe/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 164752394,
+        "fob2024": 370876289,
+        "fob2025": 475137176,
+        "cagr": 0.698
+      },
+      {
+        "name": "DANPER TRUJILLO S.A.C.",
+        "ruc": "20170040938",
+        "website": "http://www.danper.com",
+        "region": "LA LIBERTAD",
+        "fob2023": 229554459,
+        "fob2024": 274214634,
+        "fob2025": 332176936,
+        "cagr": 0.203
+      },
+      {
+        "name": "VIRU S.A.",
+        "ruc": "20610799869",
+        "website": "",
+        "region": "LA LIBERTAD",
+        "fob2023": 0,
+        "fob2024": 0,
+        "fob2025": 284960767,
+        "cagr": 0
+      },
+      {
+        "name": "COMPLEJO AGROINDUSTRIAL BETA S.A.",
+        "ruc": "20297939131",
+        "website": "www.beta.com.pe",
+        "region": "ICA",
+        "fob2023": 228158129,
+        "fob2024": 254526236,
+        "fob2025": 283713668,
+        "cagr": 0.115
+      },
+      {
+        "name": "AGRICOLA CERRO PRIETO S.A.",
+        "ruc": "20461642706",
+        "website": "www.agricolacerroprieto.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 196461527,
+        "fob2024": 178229515,
+        "fob2025": 241904796,
+        "cagr": 0.11
+      },
+      {
+        "name": "PERALES HUANCARUNA S.A.C.",
+        "ruc": "20131495006",
+        "website": "www.perhusa.com.pe",
+        "region": "CALLAO",
+        "fob2023": 110416598,
+        "fob2024": 160449198,
+        "fob2025": 209801905,
+        "cagr": 0.37799999999999995
+      },
+      {
+        "name": "EXPORTADORA ROMEX S.A.",
+        "ruc": "20522061035",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 80722624,
+        "fob2024": 175053789,
+        "fob2025": 205273764,
+        "cagr": 0.595
+      },
+      {
+        "name": "PROCESADORA LARAN SAC",
+        "ruc": "20451899881",
+        "website": "www.lacalera.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 137765472,
+        "fob2024": 164972005,
+        "fob2025": 199621987,
+        "cagr": 0.204
+      },
+      {
+        "name": "ECOSAC AGRICOLA S.A.C.",
+        "ruc": "20530184596",
+        "website": "https://www.ecosac.com.pe/",
+        "region": "PIURA",
+        "fob2023": 171261102,
+        "fob2024": 197979478,
+        "fob2025": 198154958,
+        "cagr": 0.076
+      },
+      {
+        "name": "SOCIEDAD AGRICOLA RAPEL   S.A.C.",
+        "ruc": "20451779711",
+        "website": "www.verfrut.cl",
+        "region": "PIURA",
+        "fob2023": 159850698,
+        "fob2024": 172489081,
+        "fob2025": 196828948,
+        "cagr": 0.11
+      },
+      {
+        "name": "HORTIFRUT - PERÚ S.A.C.",
+        "ruc": "20602822533",
+        "website": "http://www.hortifrut.com/",
+        "region": "LA LIBERTAD",
+        "fob2023": 147782964,
+        "fob2024": 212799944,
+        "fob2025": 181293951,
+        "cagr": 0.10800000000000001
+      },
+      {
+        "name": "AGROVISION PERU S.A.C.",
+        "ruc": "20554556192",
+        "website": "www.agrovisioncorp.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 168692532,
+        "fob2024": 192048961,
+        "fob2025": 177826412,
+        "cagr": 0.027000000000000003
+      },
+      {
+        "name": "EL PEDREGAL S.A",
+        "ruc": "20336183791",
+        "website": "http://www.elpedregalsa.com/es/",
+        "region": "PIURA",
+        "fob2023": 151210793,
+        "fob2024": 152262516,
+        "fob2025": 177322616,
+        "cagr": 0.083
+      },
+      {
+        "name": "CORPORACION AGROLATINA S.A.C.",
+        "ruc": "20176770474",
+        "website": "http://www.corpagrolatina.com/homees.html",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 126608531,
+        "fob2024": 113246244,
+        "fob2025": 167590427,
+        "cagr": 0.151
+      }
+    ]
+  },
+  "construction": {
+    "sectorTotals": {
+      "fob2023": 911055389,
+      "fob2024": 810383806,
+      "fob2025": 765914638
+    },
+    "companyCount": 271,
+    "topCompanies": [
+      {
+        "name": "COMPAÑIA MINERA MISKI MAYO S.R.L.",
+        "ruc": "20506285314",
+        "website": "http://www.miskimayo.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 572667123,
+        "fob2024": 508068525,
+        "fob2025": 450626073,
+        "cagr": -0.113
+      },
+      {
+        "name": "SESUVECA DEL PERU S.A.C.",
+        "ruc": "20504061052",
+        "website": "www.sesuvecadelperu.com",
+        "region": "CALLAO",
+        "fob2023": 83033842,
+        "fob2024": 114108997,
+        "fob2025": 97707744,
+        "cagr": 0.085
+      },
+      {
+        "name": "ANDEAN ANTHRACITE ACE S.A.",
+        "ruc": "20600881028",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 18050388,
+        "fob2024": 10609705,
+        "fob2025": 33412133,
+        "cagr": 0.361
+      },
+      {
+        "name": "UNACEM PERU S.A.",
+        "ruc": "20608552171",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 33603025,
+        "fob2024": 21564160,
+        "fob2025": 31821232,
+        "cagr": -0.027000000000000003
+      },
+      {
+        "name": "TINO EXCAVACIONES PERU S.A.C.",
+        "ruc": "20559711960",
+        "website": "",
+        "region": "LA LIBERTAD",
+        "fob2023": 48720871,
+        "fob2024": 27093220,
+        "fob2025": 31325017,
+        "cagr": -0.198
+      },
+      {
+        "name": "IMPORTACIONES QURI PERU S.A.C.",
+        "ruc": "20605811036",
+        "website": "",
+        "region": "LA LIBERTAD",
+        "fob2023": 9381783,
+        "fob2024": 13211925,
+        "fob2025": 20104019,
+        "cagr": 0.46399999999999997
+      },
+      {
+        "name": "ANDALUCITA S.A.",
+        "ruc": "20512773924",
+        "website": "www.andalucita.com",
+        "region": "CALLAO",
+        "fob2023": 19555130,
+        "fob2024": 17153745,
+        "fob2025": 16357665,
+        "cagr": -0.085
+      },
+      {
+        "name": "COMPAÑIA MINERA AGREGADOS CALCAREOS S.A. - COMACSA",
+        "ruc": "20100037689",
+        "website": "http://comacsa.com.pe/lineamineralesindustriales/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 8280270,
+        "fob2024": 10258055,
+        "fob2025": 9787347,
+        "cagr": 0.087
+      },
+      {
+        "name": "YURA S.A.",
+        "ruc": "20312372895",
+        "website": "https://www.yura.com.pe/",
+        "region": "AREQUIPA",
+        "fob2023": 12038788,
+        "fob2024": 9984526,
+        "fob2025": 9675692,
+        "cagr": -0.10400000000000001
+      },
+      {
+        "name": "CAL & CEMENTO SUR S.A.",
+        "ruc": "20115039262",
+        "website": "www.intical.com.pe",
+        "region": "PUNO",
+        "fob2023": 2552040,
+        "fob2024": 3284093,
+        "fob2025": 5848814,
+        "cagr": 0.514
+      },
+      {
+        "name": "SMYLE PERU S.A.C.",
+        "ruc": "20554603701",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 14371269,
+        "fob2024": 12792622,
+        "fob2025": 5665584,
+        "cagr": -0.37200000000000005
+      },
+      {
+        "name": "ULEXANDES S.A.C.",
+        "ruc": "20413040656",
+        "website": "www.ulexandes.com",
+        "region": "AREQUIPA",
+        "fob2023": 1928361,
+        "fob2024": 4016782,
+        "fob2025": 4565902,
+        "cagr": 0.539
+      },
+      {
+        "name": "GALLOS MARMOLERIA SA",
+        "ruc": "20123444656",
+        "website": "http://gallosmarmol.com.pe/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 2827468,
+        "fob2024": 3067265,
+        "fob2025": 4375332,
+        "cagr": 0.244
+      },
+      {
+        "name": "FCA PERUANA ETERNIT S A",
+        "ruc": "20100051240",
+        "website": "www.eternit.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 3077453,
+        "fob2024": 2759155,
+        "fob2025": 3733193,
+        "cagr": 0.10099999999999999
+      },
+      {
+        "name": "MINERA DEISI S.A.C.",
+        "ruc": "20420310383",
+        "website": "http://www.mineradeisi.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 3818372,
+        "fob2024": 3199109,
+        "fob2025": 3712386,
+        "cagr": -0.013999999999999999
+      }
+    ]
+  },
+  "chemicals": {
+    "sectorTotals": {
+      "fob2023": 858068717,
+      "fob2024": 916605158,
+      "fob2025": 900855700
+    },
+    "companyCount": 259,
+    "topCompanies": [
+      {
+        "name": "QUIMPAC S.A.",
+        "ruc": "20330791501",
+        "website": "http://quimpac.com.pe/",
+        "region": "CALLAO",
+        "fob2023": 132401432,
+        "fob2024": 122753443,
+        "fob2025": 136041793,
+        "cagr": 0.013999999999999999
+      },
+      {
+        "name": "OPP FILM S.A.",
+        "ruc": "20502351908",
+        "website": "www.obengroup.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 100927750,
+        "fob2024": 154762099,
+        "fob2025": 116543094,
+        "cagr": 0.075
+      },
+      {
+        "name": "INDUSTRIAS ELECTRO QUIMICAS S A",
+        "ruc": "20100003512",
+        "website": "www.ieqsa.com.pe",
+        "region": "CALLAO",
+        "fob2023": 113163418,
+        "fob2024": 114728100,
+        "fob2025": 112852232,
+        "cagr": -0.001
+      },
+      {
+        "name": "PERUPLAST S A",
+        "ruc": "20100175569",
+        "website": "www.peruplast.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 65839198,
+        "fob2024": 76798763,
+        "fob2025": 75908066,
+        "cagr": 0.07400000000000001
+      },
+      {
+        "name": "ALICORP SAA",
+        "ruc": "20100055237",
+        "website": "https://www.alicorp.com.pe/pe/es/productos/?sector=consumo%20masivo",
+        "region": "CALLAO",
+        "fob2023": 96308555,
+        "fob2024": 74344416,
+        "fob2025": 61837796,
+        "cagr": -0.19899999999999998
+      },
+      {
+        "name": "SAN MIGUEL INDUSTRIAS PET S.A.",
+        "ruc": "20513320915",
+        "website": "https://www.smi.com.pe/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 45105452,
+        "fob2024": 61010883,
+        "fob2025": 45189068,
+        "cagr": 0.001
+      },
+      {
+        "name": "INTRADEVCO INDUSTRIAL S.A.",
+        "ruc": "20417378911",
+        "website": "https://www.alicorp.com.pe/pe/es/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 40956728,
+        "fob2024": 29489523,
+        "fob2025": 39595634,
+        "cagr": -0.017
+      },
+      {
+        "name": "UNIQUE S.A.",
+        "ruc": "20100102413",
+        "website": "https://www.yanbal.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 29980745,
+        "fob2024": 29041110,
+        "fob2025": 33174769,
+        "cagr": 0.052000000000000005
+      },
+      {
+        "name": "PIERIPLAST S.A.C.",
+        "ruc": "20101294359",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 18828579,
+        "fob2024": 20244413,
+        "fob2025": 22434528,
+        "cagr": 0.092
+      },
+      {
+        "name": "ECOPACKING CLAMSHELLS S.A.",
+        "ruc": "20566030188",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 16978500,
+        "fob2024": 20005055,
+        "fob2025": 20055119,
+        "cagr": 0.087
+      },
+      {
+        "name": "SURPACK S.A.",
+        "ruc": "20122720650",
+        "website": "http://www.surpack.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 14068540,
+        "fob2024": 17756217,
+        "fob2025": 19116793,
+        "cagr": 0.166
+      },
+      {
+        "name": "PLUS COSMETICA SOCIEDAD ANONIMA - PLUS COSMETICA S.A.",
+        "ruc": "20335315759",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 15950961,
+        "fob2024": 17617552,
+        "fob2025": 17634469,
+        "cagr": 0.051
+      },
+      {
+        "name": "PLASTICOS AGRICOLAS Y GEOMEMBRANAS S.A.C.",
+        "ruc": "20525728600",
+        "website": "https://www.pqa.com.co/geomembranas",
+        "region": "PIURA",
+        "fob2023": 13766461,
+        "fob2024": 16271035,
+        "fob2025": 15393444,
+        "cagr": 0.057
+      },
+      {
+        "name": "ANDINA PLAST S R L",
+        "ruc": "20106876321",
+        "website": "www.andinaplast.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 10935259,
+        "fob2024": 16202980,
+        "fob2025": 15371296,
+        "cagr": 0.18600000000000003
+      },
+      {
+        "name": "LABORATORIOS PORTUGAL S R L",
+        "ruc": "20100204330",
+        "website": "https://www.laboratoriosportugal.com/",
+        "region": "AREQUIPA",
+        "fob2023": 15470825,
+        "fob2024": 12685436,
+        "fob2025": 13375296,
+        "cagr": -0.07
+      }
+    ]
+  },
+  "textiles": {
+    "sectorTotals": {
+      "fob2023": 1616705248,
+      "fob2024": 1659744641,
+      "fob2025": 1749962763
+    },
+    "companyCount": 2134,
+    "topCompanies": [
+      {
+        "name": "TOPY TOP S A",
+        "ruc": "20100047056",
+        "website": "https://www.topitop.pe/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 93390799,
+        "fob2024": 87923934,
+        "fob2025": 96697875,
+        "cagr": 0.018000000000000002
+      },
+      {
+        "name": "MICHELL Y CIA S.A.",
+        "ruc": "20100192650",
+        "website": "https://www.solalpaca.com/",
+        "region": "AREQUIPA",
+        "fob2023": 103084214,
+        "fob2024": 99936535,
+        "fob2025": 96460824,
+        "cagr": -0.033
+      },
+      {
+        "name": "TEXTILES CAMONES S.A. BIC",
+        "ruc": "20293847038",
+        "website": "www.textilescamones.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 56087449,
+        "fob2024": 77244790,
+        "fob2025": 87211570,
+        "cagr": 0.247
+      },
+      {
+        "name": "TEXTIL DEL VALLE SOCIEDAD ANONIMA DE BENEFICIO E INTERES COLECTIVO",
+        "ruc": "20104498044",
+        "website": "www.textildelvalle.pe",
+        "region": "ICA",
+        "fob2023": 62014341,
+        "fob2024": 72644912,
+        "fob2025": 84804289,
+        "cagr": 0.16899999999999998
+      },
+      {
+        "name": "PRECOTEX S.A.C.",
+        "ruc": "20306781252",
+        "website": "https://precotex.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 56625031,
+        "fob2024": 69772812,
+        "fob2025": 68372951,
+        "cagr": 0.099
+      },
+      {
+        "name": "SOUTHERN TEXTILE NETWORK S.A.C.",
+        "ruc": "20376729126",
+        "website": "http://perustn.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 57040561,
+        "fob2024": 72567377,
+        "fob2025": 67251078,
+        "cagr": 0.086
+      },
+      {
+        "name": "INDUSTRIAS NETTALCO S.A.",
+        "ruc": "20100064571",
+        "website": "www.nettalco.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 69841718,
+        "fob2024": 66568215,
+        "fob2025": 61195640,
+        "cagr": -0.064
+      },
+      {
+        "name": "CONFECCIONES TEXTIMAX S A",
+        "ruc": "20101362702",
+        "website": "www.textimax.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 51589241,
+        "fob2024": 56733743,
+        "fob2025": 58195722,
+        "cagr": 0.062
+      },
+      {
+        "name": "INCA TOPS S.A.",
+        "ruc": "20100199743",
+        "website": "https://www.incatops.com/en/ourproductsstockservice/handknitting/pujpulight/",
+        "region": "AREQUIPA",
+        "fob2023": 47032867,
+        "fob2024": 48173402,
+        "fob2025": 58021110,
+        "cagr": 0.111
+      },
+      {
+        "name": "TEXTILE SOURCING COMPANY S.A.C. BIC",
+        "ruc": "20550330050",
+        "website": "www.tsc.com.pe",
+        "region": "ICA",
+        "fob2023": 71005360,
+        "fob2024": 56953493,
+        "fob2025": 56341218,
+        "cagr": -0.109
+      },
+      {
+        "name": "HILANDERIA DE ALGODON PERUANO S.A.",
+        "ruc": "20418108151",
+        "website": "http://www.hialpesa.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 42206042,
+        "fob2024": 42175434,
+        "fob2025": 49324811,
+        "cagr": 0.081
+      },
+      {
+        "name": "SUDAMERICANA DE FIBRAS S.A.",
+        "ruc": "20330791684",
+        "website": "www.sdef.com",
+        "region": "CALLAO",
+        "fob2023": 41268514,
+        "fob2024": 36668599,
+        "fob2025": 48123253,
+        "cagr": 0.08
+      },
+      {
+        "name": "INDUSTRIA TEXTIL DEL PACIFICO S.A.",
+        "ruc": "20112316249",
+        "website": "www.intexpac.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 24041363,
+        "fob2024": 23631788,
+        "fob2025": 30405745,
+        "cagr": 0.125
+      },
+      {
+        "name": "COFACO INDUSTRIES S.A.C.",
+        "ruc": "20550948029",
+        "website": "www.cofaco.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 13947286,
+        "fob2024": 24456253,
+        "fob2025": 29782928,
+        "cagr": 0.461
+      },
+      {
+        "name": "FITESA PERU S.A.C.",
+        "ruc": "20451558383",
+        "website": "www.fitesa.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 17887243,
+        "fob2024": 22999936,
+        "fob2025": 26701677,
+        "cagr": 0.222
+      }
+    ]
+  },
+  "forestry": {
+    "sectorTotals": {
+      "fob2023": 284390760,
+      "fob2024": 276570640,
+      "fob2025": 268713081
+    },
+    "companyCount": 515,
+    "topCompanies": [
+      {
+        "name": "KIMBERLY-CLARK PERU S.R.L.",
+        "ruc": "20100152941",
+        "website": "http://www.kimberlyclark.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 31581162,
+        "fob2024": 36390524,
+        "fob2025": 58705031,
+        "cagr": 0.363
+      },
+      {
+        "name": "METROCOLOR S.A.",
+        "ruc": "20262561781",
+        "website": "www.metrocolor.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 30247208,
+        "fob2024": 24980493,
+        "fob2025": 28444076,
+        "cagr": -0.03
+      },
+      {
+        "name": "SOFTYS PERU S.A.C.",
+        "ruc": "20266352337",
+        "website": "www.protisa.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 28832946,
+        "fob2024": 36460911,
+        "fob2025": 20549330,
+        "cagr": -0.156
+      },
+      {
+        "name": "PAPELERA DEL SUR S A",
+        "ruc": "20104582428",
+        "website": "www.cartonesamerica.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 21948912,
+        "fob2024": 17714454,
+        "fob2025": 16078817,
+        "cagr": -0.14400000000000002
+      },
+      {
+        "name": "MADERERA BOZOVICH S.A.C.",
+        "ruc": "20100371741",
+        "website": "http://www.bozovich.com/",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 14652025,
+        "fob2024": 12235907,
+        "fob2025": 12704107,
+        "cagr": -0.069
+      },
+      {
+        "name": "PAPELERA NACIONAL S A",
+        "ruc": "20100047641",
+        "website": "http://www.panasa.com.pe",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 4204144,
+        "fob2024": 4135354,
+        "fob2025": 9777452,
+        "cagr": 0.525
+      },
+      {
+        "name": "MARILIA DISTRIBUCIONES EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+        "ruc": "20600891775",
+        "website": "",
+        "region": "TACNA",
+        "fob2023": 8972145,
+        "fob2024": 6201585,
+        "fob2025": 7121062,
+        "cagr": -0.109
+      },
+      {
+        "name": "PAPELERA REYES S.A.C",
+        "ruc": "20506392234",
+        "website": "www.papelerareyes.com",
+        "region": "CALLAO",
+        "fob2023": 1558960,
+        "fob2024": 10907217,
+        "fob2025": 6995251,
+        "cagr": 1.1179999999999999
+      },
+      {
+        "name": "FORSAC PERU S.A.C.",
+        "ruc": "20306219996",
+        "website": "www.forsac.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 5288904,
+        "fob2024": 6682773,
+        "fob2025": 6946481,
+        "cagr": 0.146
+      },
+      {
+        "name": "IMPORTACION EXPORTACION ALBA SOCIEDAD ANONIMA CERRADA - IMPORTACION EXPORTACION ALBA S.A.C.",
+        "ruc": "20533052453",
+        "website": "",
+        "region": "TACNA",
+        "fob2023": 7762695,
+        "fob2024": 6712869,
+        "fob2025": 5914147,
+        "cagr": -0.127
+      },
+      {
+        "name": "QUAD/GRAPHICS PERU S.R.L.",
+        "ruc": "20371828851",
+        "website": "www.quadgraphics.com",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 7352663,
+        "fob2024": 6165361,
+        "fob2025": 5848488,
+        "cagr": -0.10800000000000001
+      },
+      {
+        "name": "INDUSTRIA FORESTAL HUAYRURO S.A.C",
+        "ruc": "20352166007",
+        "website": "www.inforhuay.com",
+        "region": "UCAYALI",
+        "fob2023": 5224354,
+        "fob2024": 6618152,
+        "fob2025": 5437346,
+        "cagr": 0.02
+      },
+      {
+        "name": "LAD LUMBER S.A.C.",
+        "ruc": "20601021782",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 0,
+        "fob2024": 4793369,
+        "fob2025": 4953440,
+        "cagr": 0
+      },
+      {
+        "name": "E & J MATTHEI MADERAS DEL PERU S.A",
+        "ruc": "20503253853",
+        "website": "",
+        "region": "LIMA METROPOLITANA",
+        "fob2023": 5034380,
+        "fob2024": 4437771,
+        "fob2025": 4639024,
+        "cagr": -0.04
+      },
+      {
+        "name": "JESBILL SAC",
+        "ruc": "20611768819",
+        "website": "",
+        "region": "UCAYALI",
+        "fob2023": 0,
+        "fob2024": 858638,
+        "fob2025": 3686186,
+        "cagr": 0
+      }
+    ]
+  }
+}
